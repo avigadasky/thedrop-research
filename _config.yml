@@ -1,0 +1,8 @@
+title: TheDrop research notebook
+description: A small experiment in AI-era publishing — what survives of editorial voice when LLMs become the search interface.
+url: "https://avigadasky.github.io"
+baseurl: "/thedrop-research"
+theme: jekyll-theme-cayman
+plugins:
+  - jekyll-seo-tag
+markdown: kramdown
